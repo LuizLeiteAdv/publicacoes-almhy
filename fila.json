@@ -1,1 +1,22 @@
-{"posts": []}
+{
+  "posts": [
+    {
+      "id": "2026-12-23-administracao",
+      "data_hora": "2026-12-23T08:47:00-03:00",
+      "status": "aprovado",
+      "imagens": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg"
+      ],
+      "stories": [
+        "story-01.jpg",
+        "story-02.jpg",
+        "story-03.jpg",
+        "story-04.jpg"
+      ],
+      "legenda": "Alugar é só o começo. Há cobrança, repasse, controle de encargos e contato com o inquilino.\nArraste e veja os cuidados antes e durante a locação.\nA Almhy cuida dessa rotina para o proprietário. Chame no direct.\n\n#administracaodeimoveis #locacao #proprietario #imoveis #almhyimoveis"
+    }
+  ]
+}
