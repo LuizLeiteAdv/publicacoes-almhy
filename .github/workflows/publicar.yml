@@ -1,0 +1,41 @@
+name: Publicar no Instagram, Facebook e Stories
+
+on:
+  schedule:
+    # 11:47 UTC = 8h47 em Brasília, de segunda a sexta. Repetições cobrem atrasos do GitHub.
+    - cron: "47 11 * * 1-5"
+    - cron: "7,27,47 12-13 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    # Só roda no horário depois de a Página estar cadastrada.
+    if: ${{ github.event_name == 'workflow_dispatch' || vars.FACEBOOK_PAGE_ID != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Publicar posts aprovados
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          FACEBOOK_PAGE_ID: ${{ vars.FACEBOOK_PAGE_ID }}
+        run: python3 publicar.py --publicar
+
+      - name: Salvar o estado da fila
+        if: always()
+        run: |
+          git config user.name "Almhy Imóveis"
+          git config user.email "358061928+LuizLeiteAdv@users.noreply.github.com"
+          git add fila.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Atualiza a fila de publicações"
+            git push
+          fi
