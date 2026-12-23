@@ -3,7 +3,7 @@
     {
       "id": "2026-12-23-administracao",
       "data_hora": "2026-12-23T08:47:00-03:00",
-      "status": "aprovado",
+      "status": "publicado",
       "imagens": [
         "01.jpg",
         "02.jpg",
@@ -16,7 +16,23 @@
         "story-03.jpg",
         "story-04.jpg"
       ],
-      "legenda": "Alugar é só o começo. Há cobrança, repasse, controle de encargos e contato com o inquilino.\nArraste e veja os cuidados antes e durante a locação.\nA Almhy cuida dessa rotina para o proprietário. Chame no direct.\n\n#administracaodeimoveis #locacao #proprietario #imoveis #almhyimoveis"
+      "legenda": "Alugar é só o começo. Há cobrança, repasse, controle de encargos e contato com o inquilino.\nArraste e veja os cuidados antes e durante a locação.\nA Almhy cuida dessa rotina para o proprietário. Chame no direct.\n\n#administracaodeimoveis #locacao #proprietario #imoveis #almhyimoveis",
+      "publicado_em": "2026-12-23T14:44:51+00:00",
+      "instagram_media_id": "18015314300778245",
+      "link": "https://www.instagram.com/p/DhS3z7Gl_RZ/",
+      "facebook_post_id": "563956140136774_122230794488773496",
+      "stories_instagram": [
+        "18453578524179371",
+        "18113748836366738",
+        "17975378589198757",
+        "18042981662894104"
+      ],
+      "stories_facebook": [
+        "2049840479269604",
+        "1158007496875822",
+        "2349851685797756",
+        "3421459784707911"
+      ]
     }
   ]
 }
